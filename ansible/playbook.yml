@@ -1,0 +1,41 @@
+---
+- name: Configure Provisioned Target Application Server
+  hosts: webservers
+  gather_facts: yes
+  vars:
+    page_title: "DevOps Internship Week 6 - Server Updated via Ansible Continuous Configuration"
+    page_heading: "Application Server Environment"
+    page_description: "Infrastructure provisioned seamlessly via Terraform IaC and configured automatically via Ansible."
+    app_user: "appuser"
+
+  tasks:
+    - name: 1. Update package cache and install required packages
+      apt:
+        name:
+          - nginx
+          - curl
+          - sudo
+          - ca-certificates
+        state: present
+        update_cache: yes
+
+    - name: 2. Create application user (appuser)
+      user:
+        name: "{{ app_user }}"
+        shell: /bin/bash
+        home: "/home/{{ app_user }}"
+        create_home: yes
+        state: present
+
+    - name: 3. Deploy customized web application HTML page from template
+      template:
+        src: templates/index.html.j2
+        dest: /var/www/html/index.html
+        mode: '0644'
+
+    - name: 4. Ensure Nginx service is running
+      service:
+        name: nginx
+        state: started
+        enabled: yes
+...

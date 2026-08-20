@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page_title | default("DevOps Server - Provisioned & Configured") }}</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --accent: #38bdf8;
+            --accent-green: #4ade80;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border: #334155;
+        }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 36px;
+            max-width: 680px;
+            width: 100%;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.15);
+            color: var(--accent);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 16px;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+        }
+        h1 {
+            margin: 0 0 12px 0;
+            font-size: 2rem;
+            color: var(--text-main);
+        }
+        p {
+            color: var(--text-muted);
+            line-height: 1.6;
+            margin-bottom: 24px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-top: 24px;
+        }
+        .stat-box {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid var(--border);
+            padding: 16px;
+            border-radius: 10px;
+        }
+        .stat-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+        }
+        .stat-value {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--accent-green);
+            margin-top: 6px;
+        }
+        .status-online {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--accent-green);
+            font-weight: 600;
+        }
+        .dot {
+            width: 10px;
+            height: 10px;
+            background-color: var(--accent-green);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--accent-green);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <span class="badge">WEEK 6 DEVOPS INTERNSHIP</span>
+        <h1>{{ page_heading | default("Application Server Environment") }}</h1>
+        <p>{{ page_description | default("Infrastructure provisioned with Terraform and configured automatically with Ansible.") }}</p>
+        
+        <div class="status-online">
+            <div class="dot"></div>
+            <span>Status: Server Online & Configured</span>
+        </div>
+
+        <div class="grid">
+            <div class="stat-box">
+                <div class="stat-label">Provisioned By</div>
+                <div class="stat-value">Terraform (IaC)</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Configured By</div>
+                <div class="stat-value">Ansible Playbook</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Application User</div>
+                <div class="stat-value">{{ app_user | default("appuser") }}</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Web Service</div>
+                <div class="stat-value">Nginx / HTTP Server</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

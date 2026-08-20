@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="tfGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#844fba"/>
+      <stop offset="100%" stop-color="#5c2d91"/>
+    </linearGradient>
+    <linearGradient id="infraGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="ansGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </linearGradient>
+    <linearGradient id="cfgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="appGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="320" rx="16" fill="#0f172a"/>
+
+  <text x="500" y="42" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="20" font-weight="bold">DevOps Infrastructure &amp; Configuration Management Workflow</text>
+  <text x="500" y="66" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="13">Terraform Infrastructure Provisioning → Ansible Service Configuration</text>
+
+  <!-- Step 1: Terraform -->
+  <g transform="translate(40, 110)" filter="url(#shadow)">
+    <rect width="150" height="130" rx="12" fill="url(#tfGrad)"/>
+    <text x="75" y="45" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="bold">Terraform</text>
+    <text x="75" y="70" text-anchor="middle" fill="#e9d5ff" font-family="Segoe UI, sans-serif" font-size="11">Infrastructure</text>
+    <text x="75" y="86" text-anchor="middle" fill="#e9d5ff" font-family="Segoe UI, sans-serif" font-size="11">as Code (IaC)</text>
+    <text x="75" y="108" text-anchor="middle" fill="#d8b4fe" font-family="Segoe UI, sans-serif" font-size="10" font-style="italic">main.tf / provider</text>
+  </g>
+
+  <polygon points="230,175 220,169 220,181" fill="#38bdf8"/>
+  <path d="M 200 175 L 225 175" stroke="#38bdf8" stroke-width="3" fill="none"/>
+
+  <!-- Step 2: Infrastructure -->
+  <g transform="translate(235, 110)" filter="url(#shadow)">
+    <rect width="150" height="130" rx="12" fill="url(#infraGrad)"/>
+    <text x="75" y="45" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="bold">Infrastructure</text>
+    <text x="75" y="70" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI, sans-serif" font-size="11">Docker Host / VM</text>
+    <text x="75" y="86" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI, sans-serif" font-size="11">Target Server</text>
+    <text x="75" y="108" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, sans-serif" font-size="10" font-style="italic">Port 8080:80</text>
+  </g>
+
+  <polygon points="425,175 415,169 415,181" fill="#38bdf8"/>
+  <path d="M 395 175 L 420 175" stroke="#38bdf8" stroke-width="3" fill="none"/>
+
+  <!-- Step 3: Ansible -->
+  <g transform="translate(430, 110)" filter="url(#shadow)">
+    <rect width="150" height="130" rx="12" fill="url(#ansGrad)"/>
+    <text x="75" y="45" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="bold">Ansible</text>
+    <text x="75" y="70" text-anchor="middle" fill="#fecaca" font-family="Segoe UI, sans-serif" font-size="11">Configuration</text>
+    <text x="75" y="86" text-anchor="middle" fill="#fecaca" font-family="Segoe UI, sans-serif" font-size="11">Management</text>
+    <text x="75" y="108" text-anchor="middle" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="10" font-style="italic">playbook.yml</text>
+  </g>
+
+  <polygon points="620,175 610,169 610,181" fill="#38bdf8"/>
+  <path d="M 590 175 L 615 175" stroke="#38bdf8" stroke-width="3" fill="none"/>
+
+  <!-- Step 4: Server Config -->
+  <g transform="translate(625, 110)" filter="url(#shadow)">
+    <rect width="150" height="130" rx="12" fill="url(#cfgGrad)"/>
+    <text x="75" y="42" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold">Server Config</text>
+    <text x="75" y="66" text-anchor="middle" fill="#fef3c7" font-family="Segoe UI, sans-serif" font-size="11">• Packages (Nginx)</text>
+    <text x="75" y="84" text-anchor="middle" fill="#fef3c7" font-family="Segoe UI, sans-serif" font-size="11">• User (appuser)</text>
+    <text x="75" y="102" text-anchor="middle" fill="#fef3c7" font-family="Segoe UI, sans-serif" font-size="11">• Service Started</text>
+  </g>
+
+  <polygon points="815,175 805,169 805,181" fill="#38bdf8"/>
+  <path d="M 785 175 L 810 175" stroke="#38bdf8" stroke-width="3" fill="none"/>
+
+  <!-- Step 5: Web Application -->
+  <g transform="translate(820, 110)" filter="url(#shadow)">
+    <rect width="140" height="130" rx="12" fill="url(#appGrad)"/>
+    <text x="70" y="45" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="bold">Application</text>
+    <text x="70" y="70" text-anchor="middle" fill="#d1fae5" font-family="Segoe UI, sans-serif" font-size="11">Web Server</text>
+    <text x="70" y="86" text-anchor="middle" fill="#d1fae5" font-family="Segoe UI, sans-serif" font-size="11">Active Response</text>
+    <text x="70" y="108" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, sans-serif" font-size="10" font-style="italic">HTTP 200 OK</text>
+  </g>
+</svg>
